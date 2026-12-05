@@ -64,6 +64,8 @@ SecArch_Audit/
 │   ├── evaluation/                 # summary_day5_ablation.json e day6_error_analysis.json
 │   └── figures/                    # Gráficos de convergência, ablação e pranchas de erro
 └── notebooks/                      # 01_SecArch_Gerador_Dataset.ipynb .. 07_SecArch_Demo_Interativa.ipynb
+```
+
 
 #### A. Testar o Sistema na Prática — Demonstração Interativa *(Recomendado | GPU T4 | ~3 min de carga)*
 
