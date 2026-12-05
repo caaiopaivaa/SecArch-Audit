@@ -73,3 +73,7 @@ SecArch_Audit/
 2. Ative a GPU em **Ambiente de execução → Alterar tipo de ambiente de execução → GPU T4** (ou L4/A100).
 3. Execute as **Células 1, 2 e 3** para montar o Drive e carregar o `Qwen2.5-VL-7B` (4-bit) acoplado ao adaptador já treinado em `models/qwen25vl_secarch_qlora/final_adapter/`.
 4. Execute a **Célula 4** para auditar casos OOD prontos (`real_01.png` e `real_17.png`) ou a **Célula 5** para fazer upload de qualquer diagrama PNG/JPG novo e visualizar o grafo reconstruído e o relatório explicável (~55 s por imagem na T4).
+
+
+## Link para o projeto no Drive
+### https://drive.google.com/drive/folders/1qqQQktPuiyr3RHRzLjyAjEGBPqZR3saD?usp=sharing
